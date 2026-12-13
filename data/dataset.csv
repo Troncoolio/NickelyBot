@@ -1,0 +1,130 @@
+texto,intencion
+hola,saludo
+buenas tardes,saludo
+que tal buen dia,saludo
+buenas noches,saludo
+como esta,saludo
+disculpa,saludo
+buenas,saludo
+oye,saludo
+holis,saludo
+oye patty,saludo
+oye ely,saludo
+muchacha,saludo
+hola buenas tardes,saludo
+hola buenas noches,saludo
+hola buenos dias,saludo
+buen dia,saludo
+hola esta abierto?,consultar_horario
+abrieron hoy,consultar_horario
+a que hora cierran,consultar_horario
+a que hora cierras disculpa,consultar_horario
+disculpa a que horas cierras,consultar_horario
+muchacha a que hora cierrras,consultar_horario
+ely  hoy abrieron,consultar_horario
+paty hoy abrieron,consultar_horario
+abriran hoy,consultar_horario
+esta abierta la papeleria,consultar_horario
+van a abrir,consultar_horario
+estara abierto,consultar_horario
+a que hora cierras,consultar_horario
+a que horas cierras,consultar_horario
+hasta que hora esta abierto,consultar_horario
+tiene cartulinas,consultar_disponibilidad
+tienen lapices de dibujo?,consultar_disponibilidad
+hacen engargolados?,consultar_disponibilidad
+saca impresiones,consultar_disponibilidad
+cuantos metros de liston tiene,consultar_disponibilidad
+necesito 5 lapices,consultar_disponibilidad
+tendras,consultar_disponibilidad
+tienes lapicera,consultar_disponibilidad
+vendes hojas,consultar_disponibilidad
+vendes chicles,consultar_disponibilidad
+haces arreglos de estos,consultar_disponibilidad
+sacas rfc,consultar_disponibilidad
+sacas curp,consultar_disponibilidad
+ya le llegaron libros,consultar_disponibilidad
+vendes pasteles,consultar_disponibilidad
+le puedo apartar un altar,consultar_disponibilidad
+imprimes a color,consultar_disponibilidad
+sacas el numero de seguro social,consultar_disponibilidad
+enmicas,consultar_disponibilidad
+cuanto cuesta la copia a color,consultar_precio
+a como el pliego de papel china,consultar_precio
+cuanto sale imprimir una hoja,consultar_precio
+cuanto vale el papel china,consultar_precio
+cuanto sale el papel china,consultar_precio
+cuanto sale la plastilina,consultar_precio
+que vale la cartuila negra,consultar_precio
+que precio tiene el papel de regalo,consultar_precio
+que vale,consultar_precio
+que cuesta,consultar_precio
+a como sale la tijera,consultar_precio
+precio de la curp,consultar_precio
+cuanto me cobras por sacarme una curp,consultar_precio
+cuanto me cobra por 50 hojas,consultar_precio
+me puede sacar esta curp,solicitar_servicio
+quiero una curp,solicitar_servicio
+me puedes imprimir esto,solicitar_servicio
+me puedes engargolar este libro,solicitar_servicio
+me puedes sacar este recibo de luz,solicitar_servicio
+me imprimes esto,solicitar_servicio
+saca 2 de cada una,solicitar_servicio
+sacame 5 de cada imagen,solicitar_servicio
+necesito copias,solicitar_servicio
+me puedes escanear unos documentos,solicitar_servicio
+me puedes forrar estos libros,solicitar_servicio
+me puedes sacar este presupuesto de utiles,solicitar_servicio
+oyes me puedes hacer este presupuesto,solicitar_servicio
+me puedes enmicar esto,solicitar_servicio
+quiero hablar con alguien,hablar_con_humano
+me atiende una persona por favor,hablar_con_humano
+no me entiendes pasame con alguien,hablar_con_humano
+dile a la muchacha,hablar_con_humano
+no esta la muchacha,hablar_con_humano
+si me imprimio lo que le mande,hablar_con_humano
+ANTHONY,hablar_con_humano
+quiero devolver esto,hablar_con_humano
+me salio mal esto,hablar_con_humano
+me lo puedes cambiar,hablar_con_humano
+a que hora paso por el,hablar_con_humano
+gracias,despedida
+ok muchas gracias bye,despedida
+sale nos vemos,despedida
+va gracias,despedida
+va,despedida
+muchas gracias,despedida
+sale gracias,despedida
+ya esta,despedida
+a como las cartulinas,consultar_precio
+a como los lapices de dibujo,consultar_precio
+a como las hojas de color,consultar_precio
+a como el engargolado,consultar_precio
+a como dejas las copias,consultar_precio
+en cuanto sale el enmicado,consultar_precio
+cuanto me cobras la curp,consultar_precio
+quiero 3 copias de esto,solicitar_servicio
+quiero que me imprimas un documento,solicitar_servicio
+ocupo una curp,solicitar_servicio
+ocupo que me saques unas copias,solicitar_servicio
+quiero que me engargoles esto,solicitar_servicio
+me pasas con una persona,hablar_con_humano
+no eres humano verdad,hablar_con_humano
+me contesta alguien por favor,hablar_con_humano
+necesito hablar con la encargada,hablar_con_humano
+eres un robot,hablar_con_humano
+quiero que me atienda alguien,hablar_con_humano
+hay alguien ahi,hablar_con_humano
+no me sirve tu respuesta,hablar_con_humano
+cual es la capital de turkia,fuera_de_alcance
+cuanto es 5 por 3,fuera_de_alcance
+tipos de datos de python,fuera_de_alcance
+en que pais se fundo nueva españa,fuera_de_alcance
+a que hora juega el atlas,fuera_de_alcance
+quien es,fuera_de_alcance
+numero equivocado,fuera_de_alcance
+oyes ahí es la ferreteria,fuera_de_alcance
+a que hora es la final,fuera_de_alcance
+cuantos metros tiene 5 kilometros,fuera_de_alcance
+me pasas el numero de juan,fuera_de_alcance
+como saber si me engaña,fuera_de_alcance
